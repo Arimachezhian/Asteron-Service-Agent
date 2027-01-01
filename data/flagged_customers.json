@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T08:48:20.936Z",
-  "as_of_date": "2026-12-31",
+  "generated_at": "2027-01-01T09:01:48.734Z",
+  "as_of_date": "2027-01-01",
   "total_customers": 24,
   "flagged_count": 23,
   "flagged": [
     {
       "customer_id": "AST-20001",
       "flags": [
-        "never_serviced: 6mo since purchase, first service expected within 6mo",
+        "never_serviced: 7mo since purchase, first service expected within 6mo",
         "delivery_booking_status_unknown"
       ],
       "record": {
@@ -52,8 +52,8 @@
     {
       "customer_id": "AST-20003",
       "flags": [
-        "service_overdue: 14mo since last service (expected every 6mo)",
-        "app_inactive_13mo"
+        "service_overdue: 15mo since last service (expected every 6mo)",
+        "app_inactive_14mo"
       ],
       "record": {
         "customer_id": "AST-20003",
@@ -75,8 +75,8 @@
     {
       "customer_id": "AST-20004",
       "flags": [
-        "service_overdue: 19mo since last service (expected every 6mo)",
-        "app_inactive_22mo"
+        "service_overdue: 20mo since last service (expected every 6mo)",
+        "app_inactive_23mo"
       ],
       "record": {
         "customer_id": "AST-20004",
@@ -129,6 +129,7 @@
     {
       "customer_id": "AST-20006",
       "flags": [
+        "service_overdue: 10mo since last service (expected every 6mo)",
         "has_complaint_on_record"
       ],
       "record": {
@@ -159,7 +160,7 @@
     {
       "customer_id": "AST-20018",
       "flags": [
-        "service_overdue: 11mo since last service (expected every 6mo)",
+        "service_overdue: 12mo since last service (expected every 6mo)",
         "app_never_used_past_year_1",
         "has_complaint_on_record",
         "low_survey_score_on_record"
@@ -402,7 +403,7 @@
     {
       "customer_id": "AST-20011",
       "flags": [
-        "never_serviced: 9mo since purchase, first service expected within 6mo",
+        "never_serviced: 10mo since purchase, first service expected within 6mo",
         "no_first_service_booked_at_delivery"
       ],
       "record": {
@@ -425,8 +426,9 @@
     {
       "customer_id": "AST-20012",
       "flags": [
-        "never_serviced: 12mo since purchase, first service expected within 6mo",
-        "no_first_service_booked_at_delivery"
+        "never_serviced: 13mo since purchase, first service expected within 6mo",
+        "no_first_service_booked_at_delivery",
+        "app_inactive_12mo"
       ],
       "record": {
         "customer_id": "AST-20012",
@@ -448,7 +450,7 @@
     {
       "customer_id": "AST-20023",
       "flags": [
-        "never_serviced: 10mo since purchase, first service expected within 6mo",
+        "never_serviced: 11mo since purchase, first service expected within 6mo",
         "no_first_service_booked_at_delivery"
       ],
       "record": {
@@ -471,8 +473,9 @@
     {
       "customer_id": "AST-20015",
       "flags": [
-        "service_overdue: 20mo since last service (expected every 6mo)",
-        "app_inactive_24mo",
+        "service_overdue: 21mo since last service (expected every 6mo)",
+        "app_inactive_25mo",
+        "warranty_expiring_in_3mo",
         "has_complaint_on_record"
       ],
       "record": {
@@ -497,6 +500,7 @@
     {
       "customer_id": "AST-20016",
       "flags": [
+        "service_overdue: 19mo since last service (expected every 12mo)",
         "app_never_used_past_year_1",
         "has_complaint_on_record"
       ],
@@ -522,9 +526,9 @@
     {
       "customer_id": "AST-20013",
       "flags": [
-        "service_overdue: 23mo since last service (expected every 6mo)",
-        "app_inactive_25mo",
-        "warranty_expired_2mo_ago"
+        "service_overdue: 24mo since last service (expected every 6mo)",
+        "app_inactive_26mo",
+        "warranty_expired_3mo_ago"
       ],
       "record": {
         "customer_id": "AST-20013",
@@ -546,9 +550,9 @@
     {
       "customer_id": "AST-20014",
       "flags": [
-        "service_overdue: 28mo since last service (expected every 6mo)",
-        "app_inactive_30mo",
-        "warranty_expired_8mo_ago"
+        "service_overdue: 29mo since last service (expected every 6mo)",
+        "app_inactive_31mo",
+        "warranty_expired_9mo_ago"
       ],
       "record": {
         "customer_id": "AST-20014",
@@ -570,9 +574,9 @@
     {
       "customer_id": "AST-20021",
       "flags": [
-        "service_overdue: 22mo since last service (expected every 6mo)",
-        "app_inactive_23mo",
-        "warranty_expired_1mo_ago"
+        "service_overdue: 23mo since last service (expected every 6mo)",
+        "app_inactive_24mo",
+        "warranty_expired_2mo_ago"
       ],
       "record": {
         "customer_id": "AST-20021",
@@ -594,6 +598,7 @@
     {
       "customer_id": "AST-20017",
       "flags": [
+        "service_overdue: 10mo since last service (expected every 6mo)",
         "has_complaint_on_record",
         "low_survey_score_on_record"
       ],
